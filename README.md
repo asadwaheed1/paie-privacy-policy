@@ -33,5 +33,6 @@ This App complies with the Meta Platform Terms and Developer Policies. We only r
 We may update this policy from time to time. Any changes will be reflected in the "Effective Date" at the top of this document.
 
 ---
-**Contact**: [Your Name/Email]
+**Contact**: Asad Waheed
+**Email**: awgpower@gmail.com
 **App Name**: Personal AI Employee
